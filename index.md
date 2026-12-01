@@ -13,4 +13,4 @@ My name is {{ site.name }}, and I am a Junior Undergraduate Student at Cornell U
 
 
 
-Take a look at <a href="{{ "/projects/" | relative_url }}">my projects</a> and <a href="{{ "/cv/" | relative_url }}">CV</a>.
+Take a look at <a href="{{ "/projects/" | relative_url }}">my projects</a>, <a href="{{ "/projects/essay/" | relative_url }}">MAE 4300 essay</a>, and <a href="{{ "/cv/" | relative_url }}">CV</a>.
