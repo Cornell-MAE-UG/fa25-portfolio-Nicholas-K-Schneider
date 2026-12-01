@@ -1,7 +1,7 @@
 ---
 layout: project
-title: Essay
-published: false
+title: MAE 4300 Essay
+published: true
 essay_pdf: /assets/essay.pdf
 ---
 
@@ -17,5 +17,5 @@ essay_pdf: /assets/essay.pdf
           View / Download Report></p>
 <iframe src="{{ essay_url }}" title="{{ page.title | escape }} (PDF)" style="width: 100%; height: 75vh; border: 1px solid #ccc;"></iframe>
 {% else %}
-<p>The essay PDF is coming soon.</p>
+<p>The essay PDF is at this link.</p>
 {% endif %}
