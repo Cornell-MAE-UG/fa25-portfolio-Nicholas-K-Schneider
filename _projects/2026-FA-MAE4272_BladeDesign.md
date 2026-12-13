@@ -158,12 +158,8 @@ image: /assets/images/CAD_span.png
     <h2><span>03</span>Conclusion & Future Iterations</h2>
     <p>The design complied with given design restrictions, and sustained structural compliance within model calculations. Neither aerodynamic optimality or best fixed speed across the wind distribution was established. Obtaining representative low-Reynolds-number polars, improving BEM convergence, and characterizing friction should precede chord and pitch optimization.</p>
     <figure>
-      <img src="{{ '/assets/images/assembled_rotor.jpg' | relative_url }}" alt="Assembled wind turbine rotor" loading="lazy" />
-      <figcaption><strong>Figure 3.</strong> Assembled wind turbine rotor.</figcaption>
-    </figure>
-    <figure>
       <img src="{{ '/assets/images/01_Experimental_power_curves.png' | relative_url }}" alt="Experimental wind turbine power curves" loading="lazy" />
-      <figcaption><strong>Figure 4.</strong> <a href="{{ '/assets/images/01_Experimental_power_curves.pdf' | relative_url }}">Experimental power curves (PDF)</a></figcaption>
+      <figcaption><strong>Figure 3.</strong> <a href="{{ '/assets/images/01_Experimental_power_curves.pdf' | relative_url }}">Experimental power curves (PDF)</a></figcaption>
     </figure>
   </section>
 
