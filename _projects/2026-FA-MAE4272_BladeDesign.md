@@ -137,12 +137,12 @@ image: /assets/images/CAD_span.png
   </header>
 
   <section id="project-overview-and-design-decisions">
-    <h2><span>01</span>Project Overview</h2>
+    <h2><span>01</span>Project Overview &amp; Design Decisions</h2>
     <p>A wind turbine blade was designed to maximize the production of mechanical shaft power at a fixed angular velocity, not to exceed 2000 RPM in a prescribed wind environment. A minimum factor of safety of 1.5 is enforced. A modified SG6043 airfoil, with variable pitch and chord, was implemented across 20 radial stations along the blade span. The Blade element momentum (BEM) and quasi-static structural models guided the design to uphold the constraints of a 6.00 in span and 2 in downstream axial extent.</p>
   </section>
 
   <section id="experimental-testing">
-    <h2><span>02</span>Design &amp; Computational Modeling</h2>
+    <h2><span>02</span>Experimental Testing</h2>
     <p> The primary condition of 8 Hz sees the highest sampled power of 0.327 W occurring at 1615 RPM, from a nominal design of 1300 RPM, and F.O.S. of 18.56. The model over-predicts the measuredvalue by 154%, with a predicted 0.830 W. The model also underestimates the generating speed range. Sweeping through the torque brake loading, peak powers recorded of 0.182, 0.327 and 0.542 W occurred at mean wind velocities of 3.75, 4.31 and 4.91 m/s, respectively. This yields mechanical power coefficients of 5.08, 6.43 and 7.55%. The overall peak RPM exceeded the design speed limit of 2000 RPM. Within the limit, the highest recorded power was 0.511 W at 1815 RPM. The modeled blade elements operated below the smallest available polar Reynolds-number range. Four of 38 matches BEM did not converge, and the rotor required assisted startup at 10 Hz.</p>
     <figure>
       <img src="{{ '/assets/images/CAD_span.png' | relative_url }}" alt="Final Fusion 360 wind turbine blade showing spanwise chord taper and twist" loading="lazy" />
@@ -155,7 +155,7 @@ image: /assets/images/CAD_span.png
   </section>
 
   <section id="conclusion">
-    <h2><span>03</span>Experimental Testing &amp; Results</h2>
+    <h2><span>03</span>Conclusion</h2>
     <p>The design complied with given design restrictions, and sustained structural compliance within model calculations. Neither aerodynamic optimality or best fixed speed across the wind distribution was established. Obtaining representative low-Reynolds-number polars, improving BEM convergence, and characterizing friction should precede chord and pitch optimization.</p>
     <figure>
       <img src="{{ '/assets/images/assembled_rotor.jpg' | relative_url }}" alt="Assembled wind turbine rotor" loading="lazy" />
