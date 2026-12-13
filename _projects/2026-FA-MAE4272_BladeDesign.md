@@ -148,7 +148,10 @@ image: /assets/images/CAD_span.png
       <img src="{{ '/assets/images/CAD_span.png' | relative_url }}" alt="Final Fusion 360 wind turbine blade showing spanwise chord taper and twist" loading="lazy" />
       <figcaption><strong>Figure 1.</strong> Final 20-station blade geometry incorporating spanwise chord taper and twist.</figcaption>
     </figure>
-    <p><a href="{{ '/assets/images/02_Structural_safety_curves.pdf' | relative_url }}">Structural safety curves (PDF)</a></p>
+    <figure>
+      <img src="{{ '/assets/images/02_Structural_safety_curves.png' | relative_url }}" alt="Structural factor of safety curves for the wind turbine blade" loading="lazy" />
+      <figcaption><strong>Figure 2.</strong> <a href="{{ '/assets/images/02_Structural_safety_curves.pdf' | relative_url }}">Structural safety curves (PDF)</a></figcaption>
+    </figure>
   </section>
 
   <section id="conclusion">
@@ -156,9 +159,12 @@ image: /assets/images/CAD_span.png
     <p>The design complied with given design restrictions, and sustained structural compliance within model calculations. Neither aerodynamic optimality or best fixed speed across the wind distribution was established. Obtaining representative low-Reynolds-number polars, improving BEM convergence, and characterizing friction should precede chord and pitch optimization.</p>
     <figure>
       <img src="{{ '/assets/images/assembled_rotor.jpg' | relative_url }}" alt="Assembled wind turbine rotor" loading="lazy" />
-      <figcaption><strong>Figure 2.</strong> Assembled wind turbine rotor.</figcaption>
+      <figcaption><strong>Figure 3.</strong> Assembled wind turbine rotor.</figcaption>
     </figure>
-    <p><a href="{{ '/assets/images/01_Experimental_power_curves.pdf' | relative_url }}">Experimental power curves (PDF)</a></p>
+    <figure>
+      <img src="{{ '/assets/images/01_Experimental_power_curves.png' | relative_url }}" alt="Experimental wind turbine power curves" loading="lazy" />
+      <figcaption><strong>Figure 4.</strong> <a href="{{ '/assets/images/01_Experimental_power_curves.pdf' | relative_url }}">Experimental power curves (PDF)</a></figcaption>
+    </figure>
   </section>
 
   <section id="individual-contributions">
