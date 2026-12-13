@@ -154,7 +154,7 @@ image: /assets/images/CAD_span.png
     </figure>
   </section>
 
-  <section id="conclusion">
+  <section id="conclusion &amp; Future Iterations">
     <h2><span>03</span>Conclusion & Future Iterations</h2>
     <p>The design complied with given design restrictions, and sustained structural compliance within model calculations. Neither aerodynamic optimality or best fixed speed across the wind distribution was established. Obtaining representative low-Reynolds-number polars, improving BEM convergence, and characterizing friction should precede chord and pitch optimization.</p>
     <figure>
