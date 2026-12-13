@@ -136,8 +136,8 @@ image: /assets/images/CAD_span.png
     </div>
   </header>
 
-  <section id="project-overview-and-design-decisions">
-    <h2><span>01</span>Project Overview &amp; Design Decisions</h2>
+  <section id="project-overview-and-design-process">
+    <h2><span>01</span>Project Overview &amp; Design Process</h2>
     <p>A wind turbine blade was designed to maximize the production of mechanical shaft power at a fixed angular velocity, not to exceed 2000 RPM in a prescribed wind environment. A minimum factor of safety of 1.5 is enforced. A modified SG6043 airfoil, with variable pitch and chord, was implemented across 20 radial stations along the blade span. The Blade element momentum (BEM) and quasi-static structural models guided the design to uphold the constraints of a 6.00 in span and 2 in downstream axial extent.</p>
   </section>
 
